@@ -1,0 +1,81 @@
+# ==========================
+# Django & Python
+# ==========================
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.sqlite3
+db.sqlite3
+*.log
+*.pot
+*.py[co]
+
+# Local settings
+local_settings.py
+settings_local.py
+
+# ==========================
+# Django Specific
+# ==========================
+/media
+/static
+/staticfiles
+*.pid
+
+# Django migration files cache
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# ==========================
+# Environments & Packages
+# ==========================
+env/
+venv/
+ENV/
+.venv/
+Pipfile.lock
+poetry.lock
+
+# ==========================
+# IDE & OS Files
+# ==========================
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Coverage & Test Reports
+# ==========================
+.coverage
+coverage.xml
+htmlcov/
+nosetests.xml
+junit.xml
+
+# ==========================
+# Pytest & Unit Tests
+# ==========================
+.pytest_cache/
+.tox/
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# ==========================
+# Security & Secrets
+# ==========================
+.env
+.env.local
+.env.prod
+*.pem
+*.key
+*.crt
+
+# ==========================
+# Docker
+# ==========================
+docker-compose.override.yml
+*.pid
